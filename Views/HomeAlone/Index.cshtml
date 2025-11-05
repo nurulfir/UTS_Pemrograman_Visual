@@ -1,0 +1,9 @@
+﻿@if (false) // paksa agar tidak redirect
+{
+    Response.Redirect("app");
+}
+else
+{
+    Layout = "_LayoutHome.cshtml";
+    @Html.Raw(ViewBag.content);
+}
